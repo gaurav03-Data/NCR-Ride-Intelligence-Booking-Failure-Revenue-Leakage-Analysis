@@ -1,5 +1,5 @@
 # NCR-Ride-Intelligence-Booking-Failure-Revenue-Leakage-Analysis
-End-to-end analysis of 150K Delhi NCR ride bookings (2024) using SQL, Python &amp; Power BI. Covers data cleaning, EDA, statistical testing and an interactive dashboard to uncover cancellation patterns and revenue leakage.
+Analysis of 150K NCR ride bookings (2024) to study cancellations and revenue leakage using Python, SQL and Power BI. (Work in progress)
 # NCR Ride Booking & Business Performance Analysis
 
 Analysis of 150,000 ride bookings from 2024 to understand booking success,
